@@ -45,9 +45,7 @@ exec(compile(open(filename).read(), filename, 'exec'))
 The above command will launch the CellWalker as a panel in the UI interface of Blender as shown below.
 
 ![Cellwalker window in blender](https://github.com/utraf-pasteur-institute/Cellwalker-blender/blob/main/src/cellwalker_blank.png)
-<div align="center">Cellwalker Panel in Blender</div>  </p>
-
-
-
+<div align="center">Cellwalker Panel in Blender</div>  
+</p>
 
 All morphometric functionalities of CellWalker are accessible through this single window. Each tab in this panel is named accordingly. For example, the tab named Skeletonize contains all the functions related to skeletonization of 3D objects, such as- building, saving and opening skeletons, measurements on the skeletons etc.
