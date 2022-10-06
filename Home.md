@@ -45,7 +45,7 @@ exec(compile(open(filename).read(), filename, 'exec'))
 The above command will launch the CellWalker as a panel in the UI interface of Blender as shown below.
 
 ![Cellwalker window in blender](https://github.com/utraf-pasteur-institute/Cellwalker-blender/blob/main/src/cellwalker_blank.png)
-<div align="center">_Cellwalker Panel in Blender_</div>  </p>
+<div align="center">Cellwalker Panel in Blender</div>  </p>
 
 
 
