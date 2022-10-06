@@ -1,9 +1,9 @@
-### Dependencies
+## Dependencies
 
 * Cellwalker was build in Blender 3.2.2 (It requires Blender ≥ 2.8)
 * It also requires python 3.10 (Should be the same version of Blender Python Interactive Console)
 
-### Installing
+## Installing
 
 The CellWalker setup was tested using <a href="https://www.anaconda.com/" target="_blank">Anaconda Python</a> distribution. But it should be possible to use other python distributions as well.<br><br>
 
