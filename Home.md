@@ -1,17 +1,17 @@
 ### Dependencies
 
 * Cellwalker was build in Blender 3.2.2 (It requires Blender ≥ 2.8)
-* It requires python 3.10 (Should be the same version of Blender Python Interactive Console)
+* It also requires python 3.10 (Should be the same version of Blender Python Interactive Console)
 
 ### Installing
 
 The CellWalker setup was tested using <a href="https://www.anaconda.com/" target="_blank">Anaconda Python</a> distribution. But it should be possible to use other python distributions as well.<br><br>
 
-Clone the github repository to your local system and browse to the downloaded folder from a command line (for linux) or using Anaconda Prompt (for windows)
+Clone the GitHub repository to your local system and browse to the downloaded folder from a command line (for linux) or using Anaconda Prompt (for windows)
 
 Create an environment with Python 3.10 (according to the python version of Blender).
 ```
-conda create --name cellwalker python=3.10
+conda create --name cellWalker python=3.10
 ```
 
 Activate the newly created environment
@@ -34,7 +34,7 @@ Browse to the 'src' folder of the cloned repository and run the python script as
 ```
 python start_blender.py
 ```
-The above command will launch Blender controled by the Python script.  In Blender text editor click in “New” button to create a new file. Write the following script, replacing _PATH_ with the PyCharm script path (__init__.py)
+The above command will launch Blender controlled by the Python script.  In Blender text editor click in “New” button to create a new file. Write the following script, replacing _PATH_ with the PyCharm script path (__init__.py)
 ```
 import bpy
 import os
