@@ -2,9 +2,7 @@ The segmentation using the Convolutional neural network (CNN) is made up of four
 
 ![](https://github.com/utraf-pasteur-institute/Cellwalker-blender/blob/main/src/Semi_automatic_seg.png) 
 
-<div align="center"> Semi-automatic segmentation module. Pipeline followed to segment microscopy images, the first part corresponds to the generation of the training and testing data set. The IPython notebooks gather the image sequences of a microscopy volume an takes it as input. With the image sequence the use should also provide the corresponding mask for the CNN training. Once the dataset is trained, it is used in the inference to predict the desired segmentations in all the volume. </div> <br />
-
-
+<div align="center"> Semi-automatic segmentation module. Pipeline followed to segment microscopy images, the first part corresponds to the generation of the training and testing data set. The IPython notebooks gather the image sequences of a microscopy volume an takes it as input. With the image sequence the use should also provide the corresponding mask for the CNN training. Once the dataset is trained, it is used in the inference to predict the desired segmentations in all the volume. </div> 
 
 ## Segmentation Google Colab tools
 <div align="center"></p>
