@@ -5,7 +5,7 @@ The segmentation using the Convolutional neural network (CNN) is made up of four
 <div align="center"> Semi-automatic segmentation module. Pipeline followed to segment microscopy images, the first part corresponds to the generation of the training and testing data set. The IPython notebooks gather the image sequences of a microscopy volume an takes it as input. With the image sequence the use should also provide the corresponding mask for the CNN training. Once the dataset is trained, it is used in the inference to predict the desired segmentations in all the volume. </div> <br />
 
  
-All morphometric functionalities of CellWalker are accessible through this single window. Each tab in this panel is named accordingly. For example, the tab named Skeletonize contains all the functions related to skeletonization of 3D objects, such as- building, saving and opening skeletons, measurements on the skeletons etc.
+All morphometric functionalities of CellWalker are accessible through this single window. Each tab in this panel is named accordingly. For example, the tab named Skeletonize contains all the functions related to skeletonization of 3D objects, such as- building, saving and opening skeletons, measurements on the skeletons etc.<br />
 
 <div align="center"></p>
 <table>
@@ -13,7 +13,7 @@ All morphometric functionalities of CellWalker are accessible through this singl
         <tr>
             <th align="left">Column1</th>
             <th align="center">Column1</th>
-            <th align="right">Column1</th>
+            <th align="right">Column2</th>
         </tr>
     </thead>
     <tbody>
