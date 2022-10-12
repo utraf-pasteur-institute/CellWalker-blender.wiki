@@ -46,3 +46,43 @@ All morphometric functionalities of CellWalker are accessible through this singl
     </tbody>
 </table>
 <p></div>
+
+## Classification Google Colab tools
+<div align="center"></p>
+<table>
+    <thead>
+        <tr>
+            <th align="center">Tool</th>
+            <th align="center">Task</th>
+            <th align="center">Link to example dataset</th>
+            <th align="center">Link to the notebook in Colab</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td align="center">Classification using CNN</td>
+            <td align="center">Image Classification</td>
+            <td align="center">here</td>
+            <td>  
+                 <a href="https://colab.research.google.com/drive/1TIEr653j_EXpXCEEz1IettoDfkUkxU9D?usp=sharing"> 
+                      <div align="center"> Open in Colab 
+                      </div> 
+                 </a> 
+            </td>
+        </tr>
+    </tbody>
+    <tbody>
+        <tr>
+            <td align="center">Conventional Classification</td>
+            <td align="center">Image Classification</td>
+            <td align="center">here</td>
+            <td>  
+                 <a href="https://colab.research.google.com/drive/1TIEr653j_EXpXCEEz1IettoDfkUkxU9D?usp=sharing"> 
+                      <div align="center"> Open in Colab 
+                      </div> 
+                 </a> 
+            </td>
+        </tr>
+    </tbody>
+</table>
+<p></div>
