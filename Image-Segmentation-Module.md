@@ -23,7 +23,7 @@ All morphometric functionalities of CellWalker are accessible through this singl
             <td align="center">Segmentation using CNN</td>
             <td align="center">2D/3D Segmentation</td>
             <td align="center">here</td>
-            hola
+            <td> [https://colab.research.google.com/drive/1TIEr653j_EXpXCEEz1IettoDfkUkxU9D?usp=sharing](open) </td>
         </tr>
     </tbody>
 </table>
