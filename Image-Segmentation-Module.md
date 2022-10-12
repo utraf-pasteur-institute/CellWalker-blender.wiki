@@ -7,6 +7,7 @@ The segmentation using the Convolutional neural network (CNN) is made up of four
  
 All morphometric functionalities of CellWalker are accessible through this single window. Each tab in this panel is named accordingly. For example, the tab named Skeletonize contains all the functions related to skeletonization of 3D objects, such as- building, saving and opening skeletons, measurements on the skeletons etc.
 
+<p align="center"></p>
 <table>
     <thead>
         <tr>
@@ -23,3 +24,4 @@ All morphometric functionalities of CellWalker are accessible through this singl
         </tr>
     </tbody>
 </table>
+<p></p>
