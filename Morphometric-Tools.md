@@ -17,4 +17,12 @@ This tool calculates the angle distribution of voxels in one or more objects. Th
 ![](https://github.com/utraf-pasteur-institute/Cellwalker-blender/blob/main/src/angular.png) 
 <div align="center"> <b fontWeight: 'bold'> Angular 3d distribution principle </b> </div>
 
+## Skeletonization
+The functionality of this tool consists in reducing the three-dimensional object, in this case the granular cells, to a skeleton. Its functions are related to the skeletonization of 3D/ 2D objects, such as building, saving, and opening skeletons, measurements on skeletons, etc. The algorithm used for this operation is performed using the Kimimaro method of the Kimimaro skeletonization library.
+
+## Distance 
+The distance can be calculated by calculating the straight length between the two selected nodes. Or taking into account the mesh of the object in Blender, this can be done by employing the Dijkstra algorithm or genetic algorithms. 
+
+![](https://github.com/utraf-pasteur-institute/Cellwalker-blender/blob/main/src/distance.png) 
+<div align="center"> <b fontWeight: 'bold'> Distance cellwalker tool </b> </div>
 
