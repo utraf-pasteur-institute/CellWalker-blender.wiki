@@ -1,1 +1,0 @@
-This function was done with the aim to import all the objects in a directory. This is very important to facilitate the environment reconstruction of 3D spaces since the functions of Blender just allow one object per time.  
