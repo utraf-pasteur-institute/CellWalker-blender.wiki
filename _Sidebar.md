@@ -1,6 +1,7 @@
 **Cellwalker**
 * [Dependencies](https://github.com/utraf-pasteur-institute/Cellwalker-blender/wiki#dependencies)
 * [Installation](https://github.com/utraf-pasteur-institute/Cellwalker-blender/wiki#installing)
+* [Installation for developers](https://github.com/utraf-pasteur-institute/Cellwalker-blender/wiki/Installation-for-Developers)
 
 **Modules**
 * [Image Segmentation Tools](https://github.com/utraf-pasteur-institute/Cellwalker-blender/wiki/Image-Segmentation-Module#segmentation-google-colab-tools)
