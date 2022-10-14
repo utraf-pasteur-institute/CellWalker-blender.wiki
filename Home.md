@@ -1,6 +1,6 @@
 ## Dependencies
 
-* Cellwalker was build in Blender 3.2.2 (It requires Blender ≥ 2.8)
+* Cellwalker was build in Blender 3.2.2 (It requires Blender ≥ 3)
 
 ## Installation
 Download the [latest release](https://github.com/carson-katri/dream-textures/releases/tag/0.0.7). 
