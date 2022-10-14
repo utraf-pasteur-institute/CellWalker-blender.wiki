@@ -2,7 +2,7 @@
 
 * Cellwalker was build in Blender 3.2.2 (It requires Blender ≥ 2.8)
 
-## Windows Installation
+## Installation
 Download the [latest release](https://github.com/carson-katri/dream-textures/releases/tag/0.0.7). 
 If you had a previous version of the addon, click Remove in Blender to delete it before installing the update. Then restart Blender to ensure the old modules are unloaded. 
 
