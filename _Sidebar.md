@@ -12,11 +12,9 @@
   * [Classification tools](https://github.com/utraf-pasteur-institute/Cellwalker-blender/wiki/Image-Segmentation-Module#classification-google-colab-tools)
 -->
 
-<!--
 * [Morphometric Tools](https://github.com/utraf-pasteur-institute/Cellwalker-blender/wiki/Morphometric-Tools)
   * [Surface and Volume](https://github.com/utraf-pasteur-institute/Cellwalker-blender/wiki/Morphometric-Tools#surface-area-and-volume)
   * [Centerline and cross-section](https://github.com/utraf-pasteur-institute/Cellwalker-blender/wiki/Morphometric-Tools#centerline-and-cross-section)
   * [Angular distribution](https://github.com/utraf-pasteur-institute/Cellwalker-blender/wiki/Morphometric-Tools#angular-distribution)
   * [Skeletonization](https://github.com/utraf-pasteur-institute/Cellwalker-blender/wiki/Morphometric-Tools#skeletonizationn)
   * [Distance](https://github.com/utraf-pasteur-institute/Cellwalker-blender/wiki/Morphometric-Tools#distance)
--->
