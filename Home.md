@@ -3,11 +3,12 @@
 * Cellwalker was built on Blender 3.2.2 (It requires Blender ≥ 3)
 
 ## Installation
-Download the [latest release](https://github.com/utraf-pasteur-institute/Cellwalker-blender/blob/main/Versions/Cellwalker.zip). 
-If you had a previous version of the addon, click Remove in Blender to delete it before installing the update. Then restart Blender to ensure the old modules are unloaded. 
+Quick instructions-
+Download the repository and identify the folder 'CellWalker'. Compress the folder to create a zip file - CellWalker.zip
+Open Blender (recommended version ≥ 3).
+If you have a previous version of the CellWalker addon installed, then go to Edit>Preferences. Select Add-ons tab and search for 'CellWalker' in the list of available Add-ons. Click on the drop-down arrow to toggle the information of the addon. Click on Remove button in the information block. The Add-on will be removed. Then restart Blender to ensure the old modules are unloaded.
 
-1. The folder should be downloaded as a zip file. 
-2. Open Blender > Preferences > Add-ons > Install..., then select the file Cellwalker_v1.0.zip. The addon may take a minute to be copied into Blender.
+To install CellWalker.zip file as Add-on, start Blender and go to Edit>Preferences. Select Add-ons tab and click on Install. Now identify the CellWalker.zip file and click on Install Add-on button. If there is no error, the addon will get loaded. Now identify the CellWalker addon in the list and click on the check-box against it to activate the addon. The CellWalker add-on should now be accessible in the Sidebar which can be opened by pressing 'N' on the keyboard.
 
 ![](https://github.com/utraf-pasteur-institute/Cellwalker-blender/blob/main/misc/installation.png) 
 
