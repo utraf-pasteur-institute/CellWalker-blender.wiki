@@ -3,7 +3,6 @@
 * Other dependencies can be installed using a python environment file provided as 'cellwalker-blender.yml'. For detailed information on the python environment installation, please refer to the README.txt file inside CellWalker folder.
 
 ## Installation
-Quick instructions-<br>
 Download the repository and identify the folder 'CellWalker'. Compress the folder to create a zip file - CellWalker.zip
 Open Blender (recommended version ≥ 3).<br>
 If you have a previous version of the CellWalker addon installed, then go to Edit>Preferences. Select Add-ons tab and search for 'CellWalker' in the list of available Add-ons. Click on the drop-down arrow to toggle the information of the addon. Click on Remove button in the information block. The Add-on will be removed. Then restart Blender to ensure the old modules are unloaded.<br><br>
