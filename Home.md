@@ -9,7 +9,9 @@ If you have a previous version of the CellWalker addon installed, then go to Edi
 
 To install CellWalker.zip file as Add-on, start Blender and go to Edit>Preferences. Select Add-ons tab and click on Install. Now identify the CellWalker.zip file and click on Install Add-on button. If there is no error, the addon will get loaded. Now identify the CellWalker addon in the list and click on the check-box against it to activate the addon. The CellWalker add-on should now be accessible in the Sidebar which can be opened by pressing 'N' on the keyboard.<br><br>
 
-**Instructions to setup an Anaconda python environment so that the external python packages will work inside the blender addon.**
+![](https://github.com/utraf-pasteur-institute/Cellwalker-blender/blob/main/misc/installation.png) 
+
+## Instructions to setup an Anaconda python environment so that the external python packages will work inside the blender addon.
 
 Start the Blender software and go to script tab, see python version in the scripting window first line:<br>
 Example line- PYTHON INTERACTIVE CONSOLE 3.10.2 (main, Jan 27 2022, 08:34:43) [MSC v.1928 64 bit (AMD64)]<br>
@@ -41,7 +43,6 @@ On some systems (confirmed for Windows), the installation of the kimimaro packag
 
 Once all the packages are installed, you have to define the path for your environment folder in the config.py file which is located inside the CellWalker folder. After this compress the CellWalker folder with updated config.py file and reinstall it as Add-on as described before.<br>
 
-![](https://github.com/utraf-pasteur-institute/Cellwalker-blender/blob/main/misc/installation.png) 
 
 
 
