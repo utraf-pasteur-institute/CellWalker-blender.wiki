@@ -1,6 +1,6 @@
 ## Dependencies
 
-* Cellwalker was build in Blender 3.2.2 (It requires Blender ≥ 3)
+* Cellwalker was built on Blender 3.2.2 (It requires Blender ≥ 3)
 
 ## Installation
 Download the [latest release](https://github.com/utraf-pasteur-institute/Cellwalker-blender/blob/main/Versions/Cellwalker.zip). 
