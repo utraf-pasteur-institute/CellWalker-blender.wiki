@@ -10,7 +10,7 @@ If you have a previous version of the CellWalker addon installed, then go to Edi
 
 To install CellWalker.zip file as Add-on, start Blender and go to Edit>Preferences. Select Add-ons tab and click on Install. Now identify the CellWalker.zip file and click on Install Add-on button. If there is no error, the addon will get loaded. Now identify the CellWalker addon in the list and click on the check-box against it to activate the addon. The CellWalker add-on should now be accessible in the Sidebar which can be opened by pressing 'N' on the keyboard.<br><br>
 
-Instructions to setup an Anaconda python environment so that the external python packages will work inside the blender addon.
+**Instructions to setup an Anaconda python environment so that the external python packages will work inside the blender addon.**
 
 Start the Blender software and go to script tab, see python version in the scripting window first line:Example line- PYTHON INTERACTIVE CONSOLE 3.10.2 (main, Jan 27 2022, 08:34:43) [MSC v.1928 64 bit (AMD64)]
 
@@ -27,8 +27,7 @@ Now, start the Anaconda prompt command line window and activate the environment.
 conda activate cellwalker-blender
 ```
 
-Once activated, you should see the name of the environment in brackets at the beginning of the line- **(cellwalker-blender) C:\Users\harsh>**<br>
-See the image below.<br>
+Once activated, you should see the name of the environment in brackets at the beginning of the line- (cellwalker-blender) C:\Users\harsh> <br>
 
 
 Now you are inside the enviromnent 'cellwalker-blender'. This means, any package you will install or uninstall will happen inside the cellwalker-blender environment and it will not affect any other environments.<br>
