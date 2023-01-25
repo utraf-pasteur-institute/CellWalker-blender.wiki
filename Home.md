@@ -1,6 +1,6 @@
 ## Dependencies
 * Cellwalker was built on Blender 3.2.2 (It requires Blender ≥ 3)<br>
-* Other dependencies can be installed using a python environment file provided as 'cellwalker-blender.yml'. Detailed information on the python environment installation are given further in this document.
+* Other dependencies can be installed using a python environment file provided as 'cellwalker-blender.yml'. Detailed information on the installation of python environment are given further in this document.
 
 ## Installation
 Download the repository and identify the folder 'CellWalker'. Compress the folder to create a zip file - CellWalker.zip
