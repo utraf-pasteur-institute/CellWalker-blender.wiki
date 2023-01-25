@@ -41,7 +41,9 @@ pip install -r requirements.txt
 <br>
 On some systems (confirmed for Windows), the installation of the kimimaro package may give errors. This is because some dependencies need Microsoft Visual C++ 14.0 or greater. To resolve the issue download and install Microsoft C++ Build Tools from https://visualstudio.microsoft.com/visual-cpp-build-tools/Remember. Select Workloads and check the option of 'Desktop development using C++' during the installation. Then try installing kimimaro again using 'pip install kimimaro'.<br><br>
 
-Once all the packages are installed, you have to define the path for your environment folder in the config.py file which is located inside the CellWalker folder. After this compress the CellWalker folder with updated config.py file and reinstall it as Add-on as described before.<br>
+Once all the packages are installed, you have to define the path for your environment folder in the config.py file which is located inside the CellWalker folder. Usually, the path is- '<your_anaconda_path>/envs/cellwalker-blender/Lib/site-packages'. After updating the path in config.py file, compress the CellWalker folder again and reinstall it as Add-on as described before.<br>
+
+Alternatively, it is also possible to type your environment path in the text box provided in the CellWalker add-on.
 
 
 
