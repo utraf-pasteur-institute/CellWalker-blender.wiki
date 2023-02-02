@@ -22,7 +22,7 @@ conda env create -f cellwalker-blender.yml
 ```
 
 You can now go the 'envs' folder inside the Anaconda installation folder using a file browser. Here you will see a subfolder named 'cellwalker-blender'.
-This is the folder which holds your environment which will be useful for the CellWalker blender add-on for certain functionalities.<Br>
+This is the folder which holds your environment which will be useful for the CellWalker-blender add-on for certain functionalities.<Br>
 
 Please go to the end of this document to know how to tell CellWalker-blender add-on to use this Python environment.<br>
 
