@@ -13,8 +13,8 @@ To install CellWalker.zip file as Add-on, start Blender and go to Edit>Preferenc
 
 ## Instructions to setup an Anaconda python environment so that the external python packages will work inside the blender addon.
 
-Easiest way to create an Anaconda environment is using the .yml file provided in the repository. It sets the Python version to 3.10.6 which has been tested with Blender 3.3.1.
-Install Anaconda Python and open Anaconda Prompt command line window (on Linux just open the terminal window).
+Easiest way to create an Anaconda environment is using the .yml file provided in the repository. It sets the Python version to 3.10.6 which has been tested with Blender 3.3.1.<br>
+Install Anaconda Python (https://www.anaconda.com/products/distribution) and open the Anaconda Prompt command line window (on Linux just open the terminal window).
 Navigate to the folder where you downloaded the repository and use the following command to create the anaconda environment.
 
 ```
