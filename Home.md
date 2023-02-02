@@ -26,7 +26,7 @@ This is the folder which holds your environment which will be useful for the Cel
 
 Please go to the end of this document to know how to tell CellWalker-blender add-on to use this Python environment.<br>
 
-If you do not want to use the .yml file, then there is an option of creating the Anaconda environment yourself. This can be a lengthy process but it will give you more flexibility of install the packages and their versions that you want. Please read below to know how.<br>
+If you do not want to use the .yml file, then there is an option of creating the Anaconda environment yourself. This can be a lengthy process but it will give you more flexibility to install the packages and their versions that you want. Please read below to know how.<br>
 
 Start the Blender software and go to script tab, see python version in the scripting window first line:<br>
 Example line- PYTHON INTERACTIVE CONSOLE 3.10.2 (main, Jan 27 2022, 08:34:43) [MSC v.1928 64 bit (AMD64)]<br>
