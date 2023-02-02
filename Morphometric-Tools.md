@@ -1,28 +1,21 @@
-
-![](https://github.com/utraf-pasteur-institute/Cellwalker-blender/blob/main/src/Morphom_tools.png) 
-<div align="center"> <b fontWeight: 'bold'> 3D reconstruction and morphometric analysis of a cell. </b> After the three-dimensional reconstruction of a sample, Cellwalkers tools are used to measure elongations, volumes, areas, lengths, and organelle distribution. </div> 
-
 ## Surface area and volume
-The volume or surface area of any mesh or subsection can be calculated by selecting the region in Blender. However, user should select a closed mesh with no holes to calculate the volume. The algorithm would closed all selected objects for this operation before calculating surface area or volume. 
+The volume or surface area of multiple selected objects can be calculated and saved to a .CSV file in a chosen folder. It is advised to select a closed mesh with no holes for correct calculations. 
 
-## Centerline and cross-section 
-These tools work cooperatively to collect information from the object under study. The center line is created between two selected nodes in Blender and serves as a guide to create evenly spaced cross sections. The tool also allows to export a .csv file containing the elongation, convexity, cross-sectional area, major and minor axis.
-
-![](https://github.com/utraf-pasteur-institute/Cellwalker-blender/blob/main/src/cros.png) 
-<div align="center"> <b fontWeight: 'bold'> Cross-sectional options </b> </div>
-
-## Angular distribution 
-This tool calculates the angle distribution of voxels in one or more objects. The angle is calculated taking the mean angle formed among each voxel of a selected object and two fixed points. The first fixed point is the center point of any selected structure, and the second fixed point is a random voxel coordinates of the object which distribution we desire to know. 
-
-![](https://github.com/utraf-pasteur-institute/Cellwalker-blender/blob/main/src/angular.png) 
-<div align="center"> <b fontWeight: 'bold'> Angular 3d distribution principle </b> </div>
-
-## Skeletonization
-The functionality of this tool consists in reducing the three-dimensional object, in this case the granular cells, to a skeleton. Its functions are related to the skeletonization of 3D/ 2D objects, such as building, saving, and opening skeletons, measurements on skeletons, etc. The algorithm used for this operation is performed using the Kimimaro method of the Kimimaro skeletonization library.
+## Cross-section tool
+Making cross-sections of an object requires a centerline along which the cross-sections can be created. The cross-sections are created perpendicular to the centerline. The centerline comprises of equidistant points which provide the location to create cross-sections. 
+To create a centerline, first define the distance between cross-sections. The units will be same as those used in the loaded object. Then turn on the 'Edit' mode in blender (check drop-down menu in top-left corner of the scene window). Then select any two points to indicate the direction of the centerline. Use 'Shift' for selecting more than one points on the mesh. Once two points are selected, click create center-line button in the CellWalker add-on. A centerline object will be created.
+With centerline object created, turn on the object mode again. Select the properties of the cross-sections that you would like to calculate. Then select the folder in which the output should be saved. The output file will be a .CSV file.
+Now, in the object list, select the centerline and the object to be cross-sectioned (use 'Shift' for selecting more than one objects). Click on the 'Calculate and Save' button in the CellWalker-addon. The calculated properties of all cross-sections will be saved in the indicated folder. Along with this, a new collection will be created in the object list which holds objects of the cross-sections.
 
 ## Distance 
-The distance can be calculated by calculating the straight length between the two selected nodes. Or taking into account the mesh of the object in Blender, this can be done by employing genetic algorithms. 
+Two types of distances can be calculated between selected vertices/point on a mesh- Dijkstra distance and Straight distance.
+Dijkstra distance is the length of the shortest path on the mesh between the selected points.
+Straight distance is the Euclidean distance between the selected points. 
+As for the centerline creation, selection of vertices for distance calculation must also be done in the Edit mode.
 
-![](https://github.com/utraf-pasteur-institute/Cellwalker-blender/blob/main/src/distance.png) 
-<div align="center"> <b fontWeight: 'bold'> Distance cellwalker tool </b> </div>
+## Skeletonize
+This tool generates a skeleton for a selected object using the Kimimaro algorithm (https://github.com/seung-lab/kimimaro). The skeleton will be created as new object in the object list. The skeleton can also be exported to a .OBJ file in a selected folder.
 
+## Angular Distribution 
+This tool describes the distribution of vertices of one object (Organelle) with respect to the centroid of another object (Cell). The distribution of vertices is given in terms of average and standard deviation of angles between vectors- A: 'Centroid of cell' to 'Reference vertex in Organelle' and B: 'Centroid of cell' to 'Vertex in Organelle'.
+This distribution can be useful to describe distribution of sub-cellular organelles in the cell.
