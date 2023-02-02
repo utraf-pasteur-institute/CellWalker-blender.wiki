@@ -19,5 +19,5 @@ This tool generates a skeleton for a selected object using the Kimimaro algorith
 ## Angular Distribution 
 This tool describes the distribution of vertices of one object (Organelle) with respect to the centroid of another object (Cell). The distribution of vertices is given in terms of average and standard deviation of angles between vectors A and B-<br>
 A: 'Centroid of cell' to 'Reference vertex in Organelle'<br>
-B: 'Centroid of cell' to 'Vertex in Organelle'.<br>
+B: 'Centroid of cell' to 'Vertex in Organelle'<br>
 This distribution can be useful to describe distribution of sub-cellular organelles in the cell.
