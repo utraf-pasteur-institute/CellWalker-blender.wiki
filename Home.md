@@ -13,10 +13,29 @@ To install CellWalker.zip file as Add-on, start Blender and go to Edit>Preferenc
 
 ## Instructions to setup an Anaconda python environment so that the external python packages will work inside the blender addon.
 
+Easiest way to create an Anaconda environment is using the .yml file provided in the repository. It sets the Python version to 3.10.6 which has been tested with Blender 3.3.1.
+Install Anaconda Python and open Anaconda Prompt command line window (on Linux just open the terminal window).
+Navigate to the folder where you downloaded the repository and use the following command to create the anaconda environment.
+
+```
+conda env create -f cellwalker-blender.yml
+```
+
+You can now go the 'envs' folder inside the Anaconda installation folder using a file browser. Here you will see a subfolder named 'cellwalker-blender'.
+This is the folder which holds your environment which will be useful for the CellWalker blender add-on for certain functionalities.<Br>
+
+Please go to the end of this document to know how to tell CellWalker-blender add-on to use this Python environment.<br>
+
+If you do not want to use the .yml file, then there is an option of creating the Anaconda environment yourself. This can be a lengthy process but it will give you more flexibility of install the packages and their versions that you want. Please read below to know how.<br>
+
 Start the Blender software and go to script tab, see python version in the scripting window first line:<br>
 Example line- PYTHON INTERACTIVE CONSOLE 3.10.2 (main, Jan 27 2022, 08:34:43) [MSC v.1928 64 bit (AMD64)]<br>
 
-Create an Anaconda environment using the following command. Note that the python version specified here is 3.10 because the Blender's python version was 3.10.2.conda create --name cellwalker-blender python=3.10<br>
+Create an Anaconda environment using the following command. Note that the python version specified here is 3.10 because the Blender's python version was 3.10.2.
+
+```
+conda create --name cellwalker-blender python=3.10
+```
 
 Accept to install required packages for this environment and the command will install the environment named cellwalker-blender inside your Anaconda installation.You can check the folder in which this environment is installed. Go to folder-<br>
 <Your anaconda installation>\envs
@@ -29,7 +48,7 @@ Now, start the Anaconda prompt command line window and activate the environment.
 conda activate cellwalker-blender
 ```
 <br>
-Once activated, you should see the name of the environment in brackets at the beginning of the line- (cellwalker-blender) C:\Users\harsh> <br>
+Once activated, you should see the name of the environment in brackets at the beginning of the line- (cellwalker-blender) C:\some_path><br>
 
 
 Now you are inside the enviromnent 'cellwalker-blender'. This means, any package you will install or uninstall will happen inside the cellwalker-blender environment and it will not affect any other environments.<br>
