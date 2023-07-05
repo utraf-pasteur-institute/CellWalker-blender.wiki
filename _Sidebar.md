@@ -18,3 +18,9 @@
   * [Angular distribution](https://github.com/utraf-pasteur-institute/Cellwalker-blender/wiki/Morphometric-Tools#angular-distribution)
   * [Skeletonization](https://github.com/utraf-pasteur-institute/Cellwalker-blender/wiki/Morphometric-Tools#skeletonizationn)
   * [Distance](https://github.com/utraf-pasteur-institute/Cellwalker-blender/wiki/Morphometric-Tools#distance)
+
+* [Tutorial](https://github.com/utraf-pasteur-institute/CellWalker-blender/wiki/Tutorial#cellwalker-example)
+  * [Image Segmentation](https://github.com/utraf-pasteur-institute/CellWalker-blender/wiki/Tutorial#2image-segmentation)
+    * [Pre-processing mask](https://github.com/utraf-pasteur-institute/CellWalker-blender/wiki/Tutorial#21-pre-processing-mask)
+
+
