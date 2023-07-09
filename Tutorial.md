@@ -49,7 +49,7 @@ We will make use of the inverse process to detect the membrane of the cells. The
 We will continue with the segmentation convolutional neural network. First, we will set up the workspace by mounting google drive, establishing the hide show functions, installing the packages for segmentation, augmentation, setting TensorFlow and importing and checking the packages.
 
 <p align="center">
-
+<img width="700"  src= "https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/b8db6ecc-2093-434e-8da9-4eb4a6f3827f">
 </p>
 
 Next, we will make sure that the GPU is available.
@@ -57,5 +57,30 @@ Next, we will make sure that the GPU is available.
 <p align="center">
 <img width="700"  src= "https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/9afc7f1b-e5f0-45d4-8096-a110d963b196">
 </p>
+
+And define the data loader and augmentation functions which are necessary for both training and inference.
+
+<p align="center">
+<img width="700"  src= "https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/eab28bc9-49cd-435b-b8ee-cb27a003854b">
+</p>
+
+To set the input and pre-processing, a set of training images along with corresponding segmentation masks are used to train the model to determine segmentation masks for new images. Both are provided as images_dir and masks_dir variables, and they should contain the same number of corresponding images. We sort them, and you can see a random example in the notebook.
+
+<p align="center">
+<img width="700"  src= "https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/17e3273f-8b0f-4fcb-97bc-e1d2afe7ffdf">
+</p>
+
+Next, the input images are split in three sets. The train set is used to train the model. Validation set is used to evaluate the model performance during the training stage. The test set is kept aside for an additional independent evaluation of the stored model. The fractions of test and validation sets can be given with the variables Test_fraction and Validation_fraction. To randomize the selection, you can use a random_seed.
+
+<p align="center">
+<img width="700"  src= "https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/b83d5342-968e-488b-a9a1-0cfdfccf97dc">
+</p>
+
+Later we will check the unique pixel values in the masks and define the Segment_name can be any name which you want to give to your segmented object. The Segment_value should be the intensity value corresponding to that segment. You can choose any non-zero value from the mask's unique values. Or you can also provide multiple comma separated values.
+
+<p align="center">
+<img width="700"  src= "https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/2f773df2-3477-4727-ad26-c3949e19ff05">
+</p>
+
 
 
