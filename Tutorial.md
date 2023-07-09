@@ -48,9 +48,14 @@ We will make use of the inverse process to detect the membrane of the cells. The
 
 We will continue with the segmentation convolutional neural network. First, we will set up the workspace by mounting google drive, establishing the hide show functions, installing the packages for segmentation, augmentation, setting TensorFlow and importing and checking the packages.
 
+<p align="center">
 
+</p>
 
+Next, we will make sure that the GPU is available.
 
-
+<p align="center">
+<img width="700"  src= "https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/9afc7f1b-e5f0-45d4-8096-a110d963b196">
+</p>
 
 
