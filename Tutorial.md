@@ -127,5 +127,23 @@ The cell will help you to visualize the results. We can visualize the train and 
 
 Then we can evaluate by loading the test, selecting the name of the segment, and the label values, loading the trained model, and examining some examples.
 
+<p align="center">
+<img width="700"  src= "https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/aef40947-27c4-40aa-9b0b-5be52c5dda3a">
+</p>
+
+For the inference we will also have to select or set the values we want to predict on new images and save predicted masks. You can directly jump to this step if you already have a trained model. The only prerequisite is to compile the same model architecture as before. Just notice that this time we will leave the segment value empty. Finally, after loading the weights, the path of the images, we watch some created masks from some samples, and then test it in all the dataset.
+
+<p align="center">
+<img width="700"  src= "https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/270e06ab-6e5e-4018-be8c-b6333596f0e5">
+</p>
+
+An optional step is to label your masks as RGB. Just select the input and output folder
+
+<p align="center">
+<img width="700"  src= "https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/7b8b9494-4db2-434d-833e-e0afc2f4be1a">
+</p>
+
+
+
 
 
