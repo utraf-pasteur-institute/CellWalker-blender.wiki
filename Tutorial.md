@@ -143,7 +143,7 @@ An optional step is to label your masks as RGB. Just select the input and output
 <img width="700"  src= "https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/7b8b9494-4db2-434d-833e-e0afc2f4be1a">
 </p>
 
-### **2.3. Visualization ** 
+### **2.3. Visualization** 
 
 The notebook 'Segmentation_visualizer.ipynb' offers a user-friendly interface for visualizing segmented 3D image stacks, similar to those produced by the 'Segmentation_CNN_UNET.ipynb' notebook. It provides the capability to export selected segments as 3D objects in the widely supported Wavefront OBJ format.
 To ensure you have the necessary modules, follow these steps: Open the terminal, activate the desired environment, and execute the command 'pip install [module_name]'. You will need to select folders for the following:
@@ -171,10 +171,15 @@ Also, you can perform skeletonization and export them as individual objects. You
 
 <p align="center">
 <img width="700"  src= "https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/118ebf0a-fdb0-441a-833c-518bdb8ccfb9">
-
-
-
-
-
-
 </p>
+
+Furthermore, you have the option to visualize the skeleton of the selected segments, providing a comprehensive representation of their structure.
+
+## **3.	Morphological analysis in Blender** 
+
+To perform the morphological analysis in Blender, we need to import the "cellwalker-blender" environment from Anaconda, which should have been installed previously. In Windows the environment should be in the following path: C:\Programs\Anaconda3\environments\cellwalker-blender\lib\site-packages. Importing this path is essential.
+
+To streamline the import of multiple .OBJ files, we can leverage the "importing obj" tool. Simply click on the folder icon to select the directory where your objects are stored. In my case, I will choose the path where I stored the objects generated through my Jupyter notebooks. Alternatively, you can find additional examples of .OBJ files in the GitHub repository.
+
+
+
