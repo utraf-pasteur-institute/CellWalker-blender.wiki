@@ -181,5 +181,14 @@ To perform the morphological analysis in Blender, we need to import the "cellwal
 
 To streamline the import of multiple .OBJ files, we can leverage the "importing obj" tool. Simply click on the folder icon to select the directory where your objects are stored. In my case, I will choose the path where I stored the objects generated through my Jupyter notebooks. Alternatively, you can find additional examples of .OBJ files in the GitHub repository.
 
+### **3.1.	Importing objects**
+
+By default, Blender exports objects using its own coordinate system, preserving their position, rotation, and scale. To zoom or fit the objects in the viewer, you can click the 3D cursor at the desired location and press Ctrl+Numpad Dot (.). If you wish to move the object's origin to the center of the object, you can select the object, right-click, and navigate to "Set origin -> Origin to geometry."
+
+<p align="center">
+<img width="700"  src= "https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/3e763910-ffc9-487a-8d18-80236651aa4c">
+</p>
+
+
 
 
