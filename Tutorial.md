@@ -44,7 +44,7 @@ We will make use of the inverse process to detect the membrane of the cells. The
 <img width="700" alt="image" src="https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/51675cae-7532-4620-b7e8-c7a07ede851c">
 </p>
 
-### **2.2.	Image segmentation 2D UNET ** 
+### **2.2.	Image segmentation 2D UNET** 
 
 We will continue with the segmentation convolutional neural network. First, we will set up the workspace by mounting google drive, establishing the hide show functions, installing the packages for segmentation, augmentation, setting TensorFlow and importing and checking the packages.
 
