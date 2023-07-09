@@ -143,7 +143,38 @@ An optional step is to label your masks as RGB. Just select the input and output
 <img width="700"  src= "https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/7b8b9494-4db2-434d-833e-e0afc2f4be1a">
 </p>
 
+### **2.3. Visualization ** 
+
+The notebook 'Segmentation_visualizer.ipynb' offers a user-friendly interface for visualizing segmented 3D image stacks, similar to those produced by the 'Segmentation_CNN_UNET.ipynb' notebook. It provides the capability to export selected segments as 3D objects in the widely supported Wavefront OBJ format.
+To ensure you have the necessary modules, follow these steps: Open the terminal, activate the desired environment, and execute the command 'pip install [module_name]'. You will need to select folders for the following:
+
+* 'Non-segmented images': This folder should contain the original non-segmented images in sequential order, preferably in the PNG format. Please note that this image stack is optional and may not be required in all cases.
+
+* 'Segmented images': This folder is expected to contain the corresponding segmented images in sequential order, also preferably in the PNG format. These segmented images should align with the non-segmented images.
+
+For this part we will work with the EM and masks images from the parallel fiber segmentation. 
+
+<p align="center">
+<img width="700"  src= "https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/9e43b0b3-ed83-4950-a2bf-ff733f6db279">
+</p>
+
+<p align="center">
+<img width="700"  src= "https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/0a86030e-0234-4c42-b56f-f0bbc1272b01">
+</p>
+
+With the program, you can recolor the segments. This can be done by either selecting a palette of colors or manually entering the hex color code. Once you have chosen the desired color, simply click the 'recolor segment' button. This functionality allows you to recolor multiple objects simultaneously. Make use of the slide bar if you want to go through the 2D serial images.
+ 
+<p align="center">
+<img width="700"  src= "https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/331014cf-e762-49e9-8ded-0fb0975d1a72">
+
+Also, you can perform skeletonization and export them as individual objects. You will need to select the objects you want to skeletonize and export by clicking the checkbox and then ‘skeletonize’ and ‘export OBJ’ button. 
+
+<p align="center">
+<img width="700"  src= "https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/118ebf0a-fdb0-441a-833c-518bdb8ccfb9">
 
 
 
 
+
+
+</p>
