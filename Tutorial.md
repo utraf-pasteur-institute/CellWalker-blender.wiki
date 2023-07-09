@@ -190,5 +190,27 @@ By default, Blender exports objects using its own coordinate system, preserving 
 </p>
 
 
+### **3.2. Surface and volume**
 
+The next tool available is called the "Surface Area and Volume" tool. It calculates the surface area and volume of one or more selected objects using the mesh obtained from the .OBJ file. You can export the measurements as a .csv file by specifying the desired path. This file will contain the object name along with the corresponding surface area and volume values.
+
+<p align="center">
+<img width="700"  src= "https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/6572e6bb-2e57-4001-91dd-fa172a568ae0">
+</p>
+
+### **3.3.	Cross-sectioning and cross-section properties**
+
+Another tool at your disposal is the "Cross-Section" tool. This tool simplifies the process of defining a centerline along which cross-sections are generated. Additionally, it enables the calculation of various geometric properties of the cross-sections, such as area, perimeter, convex area, convex perimeter, equivalent diameter, convexity in terms of area, convexity in terms of perimeter, minor axis length, and major axis length.
+
+To create a centerline, first, define the desired distance between cross-sections. Then, switch to 'Edit' mode in Blender (located in the drop-down menu at the top-left corner of the scene window) and select any two points to indicate the direction of the centerline. You can hold down the 'Shift' key to select multiple points on the mesh. Once two points are selected, click the "Create Centerline" button in the CellWalker add-on. This action will generate a centerline object. Afterward, switch back to object mode.
+
+Next, select the properties of the cross-sections that you want to calculate. Choose the folder where you would like to save the output. The output file will be in .CSV format. Now, in the object list, select both the centerline and the object(s) you want to cross-section (hold down 'Shift' to select multiple objects). Finally, click on the "Calculate and Save" button in the CellWalker add-on. The calculated properties of all cross-sections will be saved in the specified folder. Additionally, a new collection will be created in the object list to store the objects representing the cross-sections. As you can see the CSV file contains the properties for each cross section we selected previously. 
+
+<p align="center">
+<img width="700"  src= "https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/086db772-c54b-446b-8f65-34766930656c">
+</p>
+
+### **3.4.	Distance Tool**
+
+Regarding the next tool distance, two types of distances can be calculated between selected vertices/points on a mesh- Dijkstra distance and Straight distance. Dijkstra distance is the length of the shortest path on the mesh between the selected points. Straight distance is the Euclidean distance between the selected points. As for the centerline creation, selection of vertices for distance calculation must also be done in the Edit mode.
 
