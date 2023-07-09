@@ -214,3 +214,22 @@ Next, select the properties of the cross-sections that you want to calculate. Ch
 
 Regarding the next tool distance, two types of distances can be calculated between selected vertices/points on a mesh- Dijkstra distance and Straight distance. Dijkstra distance is the length of the shortest path on the mesh between the selected points. Straight distance is the Euclidean distance between the selected points. As for the centerline creation, selection of vertices for distance calculation must also be done in the Edit mode.
 
+<p align="center">
+<img width="700"  src= "https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/64c0cdf3-1f9c-4c5a-b8c2-506a06687a00">
+</p>
+
+### **3.5.	Skeletonization**
+
+The skeleton tool generates a skeleton for a selected object using the Kimimaro algorithm. The skeleton will be created as a new object in the object list. The skeleton can also be exported to a .OBJ file in a selected folder. 
+
+<p align="center">
+<img width="700"  src= "https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/d0b7a592-0a4b-44d6-aacc-bef04a2c59ba">
+</p>
+
+### **3.6.	Angular distribution of objects**
+
+The last tool for Angular distribution describes the distribution of vertices of one object (Organelle) with respect to the centroid of another object (Cell). The distribution of vertices is given in terms of average and standard deviation of angles between vectors A and B- A: 'Centroid of cell' to 'Reference vertex in Organelle' B: 'Centroid of cell' to 'Vertex in Organelle' This distribution can be useful to describe distribution of subcellular organelles in the cells.
+
+<p align="center">
+<img width="700"  src= "https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/184e9f33-5d3a-47ba-9acb-e65000e6aa08">
+</p>
