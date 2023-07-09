@@ -82,5 +82,50 @@ Later we will check the unique pixel values in the masks and define the Segment_
 <img width="700"  src= "https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/2f773df2-3477-4727-ad26-c3949e19ff05">
 </p>
 
+The next part is to check the label selection in the data before and after the augmentation this is possible thanks to the visualization algorithms.
+
+<p align="center">
+<img width="700"  src= "https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/69260fa5-98dc-4f6b-adc7-e5e4aac46a6d">
+</p>
+<p align="center">
+<img width="700"  src= "https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/a47212ad-ee14-4a4e-9999-7e3f2470788d">
+</p>
+
+After we can define the U-net parameters you can see what the options for each parameter are and for what they use in the description. For instance, the encoder weights typically consist of multiple convolutional and pooling layers that progressively down sample the input, extracting abstract representations along the way. 
+
+The backbone is the name of a classification model to be used as a feature extractor to build segmentation models. And you have all these options. The batch is the number of samples that will be used in one step and the epochs is the number of trainings that happens on the full training dataset. 
+
+<p align="center">
+<img width="700"  src= "https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/4a806998-a1cc-48eb-8020-b2aa3bd4dd1a">
+</p>
+<p align="center">
+<img width="700"  src= "https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/7db5aae6-87ce-4e9e-8236-d825993c6a9d">
+</p>
+
+Here we set the parameters and later create the model. 
+
+<p align="center">
+<img width="700"  src= "https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/6b160006-044a-4ecb-a00d-6a9f3c59f8c0">
+</p>
+
+We define the output folder for the trained model and set up model callbacks for learning rate scheduling and best checkpoints saving. 
+
+<p align="center">
+<img width="700"  src= "https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/eff08829-4999-4ce1-9229-f751f4eeffba">
+</p>
+
+And we trained the model. 
+<p align="center">
+<img width="700"  src= "https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/99445709-4deb-4ee9-a546-9c7542b9d34f">
+</p>
+
+The cell will help you to visualize the results. We can visualize the train and validation iou_score values and the train and validation loss values. If there is a gradual lowering of values for further epochs it may suggest that the training process is proceeding correctly. Sudden jumps in the iou scores or the loss values may indicate unstable learning.
+
+<p align="center">
+<img width="700"  src= "https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/04a36aa3-be76-47b0-a048-b35637bd46f5">
+</p>
+
+Then we can evaluate by loading the test, selecting the name of the segment, and the label values, loading the trained model, and examining some examples.
+
 
 
