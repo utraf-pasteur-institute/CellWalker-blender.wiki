@@ -10,8 +10,10 @@ The datasets for P3 and P7 in this research were sourced from the medial section
 
 <p align="center">
   <img src="https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/50b10b94-20c3-4f3e-bf99-26fb1a19d03b" alt="Caption for the picture." width="982">
-*Manual Segmentation of P0 using VAST*
+  <p style="font-style: italic;">Manual Segmentation of P0 using VAST</p>
 </p>
+
+
 
 
 *References*
