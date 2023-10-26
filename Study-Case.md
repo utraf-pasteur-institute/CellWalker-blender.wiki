@@ -2,4 +2,5 @@
 
 ***
 
-In this research, we employ Cellwalker to conduct a morphological analysis of a novel tunneling connection recently identified in our laboratory, as detailed in the paper titled  ["3D reconstruction of the cerebellar germinal layer reveals tunneling connections between developing granule cells"](https://www.science.org/doi/10.1126/sciadv.adf3471). These connections were analyzed in the External Granular Layer (EGL) of the developing cerebellum in a seven-day-old mouse. Moreover, along this study case we will provide additional insights into these connections at earlier developmental stages, specifically at postnatal days 3 and 0.
+In this research, we employ Cellwalker to conduct a morphological analysis of a novel tunneling connection recently identified in our laboratory, as detailed in the paper titled  ["3D reconstruction of the cerebellar germinal layer reveals tunneling connections between developing granule cells"](https://www.science.org/doi/10.1126/sciadv.adf3471). These connections were analyzed in the External Granular Layer (EGL) of the developing cerebellum in a seven-day-old mouse. Moreover, along this study case we will provide additional insights into these connections at earlier developmental stages, specifically at postnatal days 0 and 3.
+
