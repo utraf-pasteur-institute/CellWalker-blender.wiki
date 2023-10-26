@@ -13,7 +13,7 @@ The datasets for P3 and P7 in this research were sourced from the medial section
 *Manual Segmentation of P0 using VAST*
 
 ## 2. Morphological Analysis
-The morphological analysis was performed in Blender by making use of Cellwalker, objects were imported using import objects Cellwalker's subtool. 
+The morphological analysis was performed in Blender by making use of Cellwalker, objects were imported using "import objects" Cellwalker's subtool. 
 
 ### 2.1 
 
