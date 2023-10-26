@@ -8,7 +8,8 @@ In this study case, we employed Cellwalker to conduct a morphological analysis o
 
 The datasets for P3 and P7 in this research were sourced from the medial section of the cerebellar vermis in unsexed CD1 wild-type mice pups, which were originally published and can be accessed online at [Wilson et al. 2019](https://bossdb.org/project/wilson2019).Posteriorly, the data was segmented manually using [VAST (Volume Annotation and Segmentation Tool)](https://lichtman.rc.fas.harvard.edu/vast/) ()
 
-![Caption for the picture.]<img width="982" alt="image" src="https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/50b10b94-20c3-4f3e-bf99-26fb1a19d03b">
+![Caption for the picture.](https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/50b10b94-20c3-4f3e-bf99-26fb1a19d03b)
+
 
 *References*
 Berger, D. R., Seung, H. S., & Lichtman, J. W. (2018). VAST (Volume Annotation and Segmentation Tool): Efficient manual and semi-automatic labeling of large 3D image stacks. Frontiers in Neural Circuits, 12. https://doi.org/10.3389/fncir.2018.00088
