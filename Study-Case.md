@@ -8,16 +8,11 @@ In this study case, we employed Cellwalker to conduct a morphological analysis o
 
 The datasets for P3 and P7 in this research were sourced from the medial section of the cerebellar vermis in unsexed CD1 wild-type mice pups, which were originally published and can be accessed online at [Wilson et al. 2019](https://bossdb.org/project/wilson2019).Posteriorly, the data was segmented manually using [VAST (Volume Annotation and Segmentation Tool)](https://lichtman.rc.fas.harvard.edu/vast/) ()
 
-<div style="text-align: center;">
-  ![Manual Segmentation of P0 using VAST](https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/50b10b94-20c3-4f3e-bf99-26fb1a19d03b)
-  <p style="font-style: italic; text-align: center;">Manual Segmentation of P0 using VAST</p>
-</div>
-
 <p align="center">
   <img src="https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/50b10b94-20c3-4f3e-bf99-26fb1a19d03b" alt="Caption for the picture." width="982">
+*Manual Segmentation of P0 using VAST*
 </p>
 
-*Manual Segmentation of P0 using VAST*
 
 *References*
 
