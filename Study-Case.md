@@ -11,9 +11,10 @@ The datasets for P3 and P7 in this research were sourced from the medial section
 <p align="center">
   <img src="https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/50b10b94-20c3-4f3e-bf99-26fb1a19d03b" alt="Caption for the picture." width="982">
 </p>
+
 *Manual Segmentation of P0 using VAST*
 
 
-*References*
+**References**
 
 Berger, D. R., Seung, H. S., & Lichtman, J. W. (2018). VAST (Volume Annotation and Segmentation Tool): Efficient manual and semi-automatic labeling of large 3D image stacks. Frontiers in Neural Circuits, 12. https://doi.org/10.3389/fncir.2018.00088
