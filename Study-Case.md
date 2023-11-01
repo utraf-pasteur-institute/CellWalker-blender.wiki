@@ -18,6 +18,7 @@ The morphological analysis was performed in Blender by making use of Cellwalker,
 ### 2.1 Intercellular Connection Analysis
 
 
+<img width="1331" alt="image" src="https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/8e4fb387-5638-49e5-9ff8-b550318d1e8f">
 
 **References**
 
