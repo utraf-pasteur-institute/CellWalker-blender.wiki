@@ -17,19 +17,20 @@ The morphological analysis was performed in Blender by making use of Cellwalker,
 
 ### 2.1 Intercellular Connection Analysis
 
+To investigate the diversity of interconnections among cerebellar granule cell pairs at different developmental stages (P0, P3, and P7), we applied a cross-sectional analysis approach to these interconnected pairs. This method allowed us to gain insights into the structural characteristics and variations of the interconnections across these critical time points in cerebellar development.
 
 <p align="center">
    <img width="982" alt="ICs-crossection" src="https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/2652d645-3a3c-40c2-855e-99c925791d8f">
 </p>
 
-*Manual Segmentation of P0 using VAST*
+*Cross-sectional analysis of interconenction in P0 using an step = 0.05 nm in Cellwalker*
 
-
+Subsequently, we employed the ```skeletonize``` tool to trace a central line through the interconnection's centerpoints. This generated an output that could be effectively utilized with the ```Dijkstra``` tool to determine the length of the interconnection. Alternatively, users could leverage the ```Straight distance``` tool for this purpose. This approach offered significant advantages over traditional serial viewers, as interconnections often traverse multiple slices and cannot be fully appreciated from a single cross-section.
 <p align="center">
    <img width="982" alt="distance-ics-skeleton" src="https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/c41e9cfa-c947-42e0-8fc0-39526272881e">
 </p>
 
-*Cross-sectional analysis of interconenction in P0 using an step = 0.05 nm in Cellwalker*
+*Distance Analysis by using skeletonization of Cellwalker*
 
 ### 2.2 Protrusion Analysis
 
