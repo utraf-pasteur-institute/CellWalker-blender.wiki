@@ -44,13 +44,28 @@ The morphological analysis was performed in Blender by making use of Cellwalker,
    <img width="982" alt="image" src="https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/029b93ed-5d37-42ab-bf45-447ae36a41ff">
 </p>
 
+*Distance analysis of protrusions in P0 using Cellwalker*
+
 ### 2.3 Intracellular Components Analysis
 
-<img width="982" alt="image" src="https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/72ae65f3-ad26-488f-803b-51b0ca375afb">
+<p align="center">
+   <img width="982" alt="image" src="https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/72ae65f3-ad26-488f-803b-51b0ca375afb">
+</p>
 
-<img width="982" alt="image" src="https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/1b0f3dd4-057c-4cae-9a75-61f1c5b6bdcf">
+*Surface and Volume of intracellular conmponents in P0 using Cellwalker*
 
-<img width="618" alt="image" src="https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/c6847324-b7d7-4591-b7a3-118b4cd4b0d5">
+<p align="center">
+   <img width="982" alt="image" src="https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/1b0f3dd4-057c-4cae-9a75-61f1c5b6bdcf">
+</p>
+
+*Angular distribution of Golgi around the nucleus in P0 using Cellwalker*
+
+<p align="center">
+  <img width="618" alt="image" src="https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/c6847324-b7d7-4591-b7a3-118b4cd4b0d5">
+</p>
+
+*Intracellular component distribution between Cellwalker and using a serial image viewer*
+
 
 ## 2. Results
 
