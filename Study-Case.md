@@ -89,23 +89,9 @@ The previous study found that interconnection lengths in mitotic cells ranged fr
 
 
 P0: 
-Object name	Surface area	Volume
-Segment__0001_Cell2	471.4051618	58.34924964
-Segment__0002_Nuclei_2	172.6175185	94.36790273
-Segment__0006_Nuclei_1	194.1598799	100.3960812
-Segment__0008_Golgi_2	14.15677955	0.365048327
-Segment__0009_Golgi_1	9.450310286	0.295531511
-Segment__0004_Cell1.002	670.1624914	84.36082585
 
-
-Connection length: 6.24 um
-Connection diameter (average of major axis value along cross-sections) 0.62 um
 
 Cell1
-
-Golgi distribution
-Mean 26.28 
-Std 14.47
 
 Protrusion lengths
 Calculated using the example provided on the github
@@ -121,9 +107,6 @@ Calculated using the example provided on the github
 Lamellipodia: 6.38 um
 Filopodia: No present
 
-Golgi distribution
-Mean 22.65
-Std 15.31
 
 P3: 
 
@@ -155,9 +138,6 @@ P7:
 
 Cell1
 
-Golgi distribution
-Mean 94.2616
-Std 39.8024
 
 Protrusion lengths
 Calculated using the example provided on the github
@@ -172,9 +152,13 @@ Calculated using the example provided on the github
 12.7061445
 25.5463627
 
-Golgi distribution
-Mean 33.8079
-Std 17.0051
+* Interconnection Analysis
+| Stage | Connection Length (um) | Connection Diameter (Average) (um) |
+|-------|------------------------|------------------------------------|
+| P0    | 6.24                   | 0.62                               |
+| P3    | 1.57                   | 0.80                               |
+| P7    | 2.31570784             | 0.640586644                        |
+
 
 * Golgi Distribution
 
