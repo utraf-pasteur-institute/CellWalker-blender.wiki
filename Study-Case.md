@@ -41,6 +41,10 @@ The morphological analysis was performed in Blender by making use of Cellwalker,
 
 ## 2. Results
 
+<img width="982" alt="image" src="https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/72ae65f3-ad26-488f-803b-51b0ca375afb">
+
+<img width="982" alt="image" src="https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/1b0f3dd4-057c-4cae-9a75-61f1c5b6bdcf">
+
 
 
 **References**
