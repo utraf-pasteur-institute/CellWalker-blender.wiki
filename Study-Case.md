@@ -80,13 +80,79 @@ In addition, the paper highlights that during cell division, mitotic cells displ
 
 The previous study found that interconnection lengths in mitotic cells ranged from 1.3 to 2.25 μm, whereas in migrating cells, they were slightly longer, falling between 1.85 and 2.6 μm, suggesting that ICs can extend over greater distances in migrating cells compared to mitotic ones. Additionally, the diameter of connections in mitotic cells was larger, measuring between 0.85 and 1.082 μm, while in migrating cells, it was slightly smaller, ranging from 0.604 to 0.789 μm. 
 
+P0: 
+Connection length: 6.24 um
+Connection diameter (average of major axis value along cross-sections) 0.62 um
+
+Cell1
+
+Golgi distribution
+Mean 
+Std 
+
+Protrusion lengths
+Calculated using the example provided on the github
+
+Cell 2
+
+Protrusion lengths
+Calculated using the example provided on the github
+
+Golgi distribution
+Mean 
+Std 
+
+P3: 
+Connection length: 6.24 um
+Connection diameter (average of major axis value along cross-sections) 0.62 um
+
+Cell1
+
+Golgi distribution
+Mean 
+Std 
+
+Protrusion lengths
+Calculated using the example provided on the github
+
+Cell 2
+
+Protrusion lengths
+Calculated using the example provided on the github
+
+Golgi distribution
+Mean 
+Std 
+
+
 P7:
 Connection length: 2.32 um
 Connection diameter (average of major axis value along cross-sections) 0.64 um
 
-P0: 
-Connection length: 6.24 um
-Connection diameter (average of major axis value along cross-sections) 0.62 um
+Cell1
+
+Golgi distribution
+Mean 94.2616
+Std 39.8024
+
+Protrusion lengths
+Calculated using the example provided on the github
+24.0401553
+11.8789614
+
+Cell 2
+
+Protrusion lengths
+Calculated using the example provided on the github
+22.2742206
+12.7061445
+25.5463627
+
+Golgi distribution
+Mean 33.8079
+Std 17.0051
+
+
 
 
 **References**
