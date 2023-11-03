@@ -25,7 +25,8 @@ To investigate the diversity of interconnections among cerebellar granule cell p
 
 *Cross-sectional analysis of interconenction in P0 using an step = 0.05 nm in Cellwalker*
 
-Subsequently, we employed the ```skeletonize``` tool to trace a central line through the interconnection's centerpoints. This generated an output that could be effectively utilized with the ```Dijkstra``` tool to determine the length of the interconnection. Alternatively, users could leverage the ```Straight distance``` tool for this purpose. This approach offered significant advantages over traditional serial viewers, as interconnections often traverse multiple slices and cannot be fully appreciated from a single cross-section.
+Subsequently, we employed the ```skeletonize``` tool to trace a central line through the interconnection's centerpoints. This generated an output that could be effectively utilized with the ```Dijkstra distance``` tool to determine the length of the interconnection. Alternatively, users could make use of the ```Straight distance``` tool for this purpose. This approach offered significant advantages over traditional serial viewers, as interconnections often traverse multiple slices and cannot be fully appreciated from a single cross-section.
+
 <p align="center">
    <img width="982" alt="distance-ics-skeleton" src="https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/c41e9cfa-c947-42e0-8fc0-39526272881e">
 </p>
@@ -33,6 +34,8 @@ Subsequently, we employed the ```skeletonize``` tool to trace a central line thr
 *Distance Analysis by using skeletonization of Cellwalker*
 
 ### 2.2 Protrusion Analysis
+
+In the previous[study](https://www.science.org/doi/10.1126/sciadv.adf3471), we noted that certain IC-connected granule cells (GCs) within the inner external granular layer (iEGL) exhibited exceptionally long protrusions, extending up to 30 μm in length. This observation prompted us to explore the possibility that ICs, assuming their origin during cell division, could maintain their connections for an extended period after mitosis concludes. To stydy this phenomenon further, we employed the Cross-section Tool to scrutinize these protrusions within our interconnected cell pairs. Our objective was to discern the nature of these protrusions (whether they resembled lamellipodia or filopodia) and estimate the time required for their growth and development. 
 
 <p align="center">
    <img width="982" alt="crossection-protrustions" src="https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/dc684694-be02-4c66-bec9-30d41a00df54">
