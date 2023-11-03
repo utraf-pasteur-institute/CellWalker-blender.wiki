@@ -126,19 +126,6 @@ Mean 22.65
 Std 15.31
 
 P3: 
-Connection length: 1.58
-Connection diameter (average of major axis value along cross-sections) 0.80
-
-Object name	Surface area	Volume
-Segment__0001_Cell1_	662.3689436	89.55619348
-Segment__0002_Cell1_.Nuclei_1	196.7472317	97.85052382
-Segment__0003_Cell1_.Cell_2	713.0844669	86.71656801
-Segment__0004_Cell1_.Cell_2.Nuclei_2	204.9371815	103.8817557
-Segment__0005_Cell1_.TNT	6.273187868	0.477652521
-Segment__0006_Cell1_.Golgi_C1	11.20271208	0.408482947
-Segment__0007_Cell1_.Centrosome_C1	0.479960734	0.013731866
-Segment__0008_Cell1_.Cell_2.Centrosome_C1	0.52751811	0.018275829
-Segment__0009_Cell1_.Cell_2.Golgi_C1	10.82719436	0.638022042
 
 
 Cell1
@@ -165,8 +152,6 @@ Std 1.18
 
 
 P7:
-Connection length: 2.32 um
-Connection diameter (average of major axis value along cross-sections) 0.64 um
 
 Cell1
 
@@ -191,8 +176,19 @@ Golgi distribution
 Mean 33.8079
 Std 17.0051
 
+* Golgi Distribution
+
+| Stage | Cell | Mean    | Std     |
+|-------|------|---------|---------|
+| P0    | 1    | 26.28   | 14.47   |
+|       | 2    | 22.65   | 15.31   |
+| P3    | 1    | 7.64    | 3.77    |
+|       | 2    | 2.40    | 1.18    |
+| P7    | 1    | 94.2616 | 39.8024 |
+|       | 2    | 33.8079 | 17.0051 |
 
 
+* Surface and Volumes 
 
 |   Stage   | Organelle  | Cell  | Surface Area (μm²) | Volume (μm³)  |
 |:---------:|------------|-------|----------------------|----------------|
