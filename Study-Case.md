@@ -43,7 +43,6 @@ In the previous[study](https://www.science.org/doi/10.1126/sciadv.adf3471), we n
 
 *Cross-sectional analysis of protrusions in P0 using an step = 0.05 nm in Cellwalker*
 
-
 <p align="center">
    <img width="982" alt="image" src="https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/029b93ed-5d37-42ab-bf45-447ae36a41ff">
 </p>
@@ -51,6 +50,8 @@ In the previous[study](https://www.science.org/doi/10.1126/sciadv.adf3471), we n
 *Distance analysis of protrusions in P0 using Cellwalker*
 
 ### 2.3 Intracellular Components Analysis
+
+In addition, the paper highlights that during cell division, mitotic cells display a Golgi apparatus that is broken into smaller parts scattered throughout the cell. To better understand and quantify this observation, we implemented a straightforward method. This method selects a random point within the Golgi, identifies the centrosome of the cell's nucleus, and then calculates the angle between these two points and all other points within the Golgi. This angle measurement helps us assess the distribution of Golgi fragments in relation to the nucleus, providing valuable insights into cellular organization during mitosis. For this step we make use of ```Angular Distrbution```
 
 <p align="center">
    <img width="982" alt="image" src="https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/72ae65f3-ad26-488f-803b-51b0ca375afb">
