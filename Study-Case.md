@@ -186,6 +186,27 @@ Std 17.0051
 
 
 
+|   Stage   | Organelle  | Cell  | Surface Area (μm²) | Volume (μm³)  |
+|:---------:|------------|-------|----------------------|----------------|
+|    P0     | Cell       |   1   | 670.16               | 84.36          |
+|    P0     | Cell       |   2   | 471.41               | 58.35          |
+|    P0     | Golgi      |   1   | 9.45                 | 0.30           |
+|    P0     | Golgi      |   2   | 14.16                | 0.37           |
+|    P0     | Nuclei     |   1   | 194.16               | 100.40         |
+|    P0     | Nuclei     |   2   | 172.62               | 94.37          |
+
+
+|   Stage   | Organelle  | Cell  | Surface Area (μm²) | Volume (μm³)  |
+|:---------:|------------|-------|----------------------|----------------|
+|    P3     | Cell       |   1   | 662.37               | 89.56          |
+|    P3     | Cell       |   2   | 713.08               | 86.72          |
+|    P3     | Golgi      |   1   | 11.20                | 0.41           |
+|    P3     | Golgi      |   2   | 10.83                | 0.64           |
+|    P3     | Nuclei     |   1   | 196.75               | 97.85          |
+|    P3     | Nuclei     |   2   | 204.94               | 103.88         |
+
+
+
 **References**
 
 Berger, D. R., Seung, H. S., & Lichtman, J. W. (2018). VAST (Volume Annotation and Segmentation Tool): Efficient manual and semi-automatic labeling of large 3D image stacks. Frontiers in Neural Circuits, 12. https://doi.org/10.3389/fncir.2018.00088
