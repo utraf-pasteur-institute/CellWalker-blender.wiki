@@ -135,6 +135,16 @@ The previous study found that interconnection lengths in mitotic cells ranged fr
 |    P3     | Nuclei     |   2   | 204.94               | 103.88         |
 
 
+|   Stage   | Organelle  | Cell  | Surface Area (μm²)   | Volume (μm³)   |
+|:---------:|------------|-------|----------------------|----------------|
+|    P7     | Cell       |   1   | 454.91               | 177.65         |
+|    P7     | Cell       |   2   | 492.72               | 208.35         |
+|    P7     | Golgi      |   1   |  15.93               |   0.99         |
+|    P7     | Golgi      |   2   |  14.11               |   1.04         |
+|    P7     | Nuclei     |   1   | 190.17               |  98.29         |
+|    P7     | Nuclei     |   2   | 202.48               | 101.94         |
+
+
 
 **References**
 
