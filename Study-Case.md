@@ -94,18 +94,15 @@ P0:
 Cell1
 
 Protrusion lengths
-Calculated using the example provided on the github
 
-Lamellipodia: 11.71 um
-Filopodia: 9.94 um
+11.71 um
+9.94 um
 
 Cell 2
 
 
 Protrusion lengths
-Calculated using the example provided on the github
-Lamellipodia: 6.38 um
-Filopodia: No present
+6.38 um
 
 
 P3: 
@@ -118,7 +115,6 @@ Mean 7.64
 Std 3.77
 
 Protrusion lengths
-Calculated using the example provided on the github
 12.50 um
 
 Cell 2
@@ -127,11 +123,7 @@ Protrusion lengths
 9.51 um 
 9.21 um
 
-Calculated using the example provided on the github
 
-Golgi distribution
-Mean 2.40
-Std 1.18
 
 
 P7:
@@ -140,19 +132,18 @@ Cell1
 
 
 Protrusion lengths
-Calculated using the example provided on the github
 24.0401553
 11.8789614
 
 Cell 2
 
 Protrusion lengths
-Calculated using the example provided on the github
 22.2742206
 12.7061445
 25.5463627
 
 * Interconnection Analysis
+
 | Stage | Connection Length (um) | Connection Diameter (Average) (um) |
 |-------|------------------------|------------------------------------|
 | P0    | 6.24                   | 0.62                               |
