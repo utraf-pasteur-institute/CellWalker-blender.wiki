@@ -19,23 +19,30 @@ The morphological analysis was performed in Blender by making use of Cellwalker,
 
 
 <p align="center">
-   <img width="982" alt="image" src="https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/2652d645-3a3c-40c2-855e-99c925791d8f">
+   <img width="982" alt="ICs-crossection" src="https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/2652d645-3a3c-40c2-855e-99c925791d8f">
 </p>
 
 *Manual Segmentation of P0 using VAST*
 
 
 <p align="center">
-   <img width="982" alt="image" src="https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/c41e9cfa-c947-42e0-8fc0-39526272881e">
+   <img width="982" alt="distance-ics-skeleton" src="https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/c41e9cfa-c947-42e0-8fc0-39526272881e">
 </p>
 
-*Cross-sectional analysis of interconenction in P0 using an step = 0.05nm in Cellwalker*
+*Cross-sectional analysis of interconenction in P0 using an step = 0.05 nm in Cellwalker*
 
 ### 2.2 Protrusion Analysis
 
-<img width="982" alt="image" src="https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/dc684694-be02-4c66-bec9-30d41a00df54">
+<p align="center">
+   <img width="982" alt="crossection-protrustions" src="https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/dc684694-be02-4c66-bec9-30d41a00df54">
+</p>
 
-<img width="982" alt="image" src="https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/029b93ed-5d37-42ab-bf45-447ae36a41ff">
+*Cross-sectional analysis of protrusions in P0 using an step = 0.05 nm in Cellwalker*
+
+
+<p align="center">
+   <img width="982" alt="image" src="https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/029b93ed-5d37-42ab-bf45-447ae36a41ff">
+</p>
 
 ### 2.3 Intracellular Components Analysis
 
