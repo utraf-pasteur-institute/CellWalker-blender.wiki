@@ -87,8 +87,8 @@ Connection diameter (average of major axis value along cross-sections) 0.62 um
 Cell1
 
 Golgi distribution
-Mean 
-Std 
+Mean 26.28
+Std 14.47
 
 Protrusion lengths
 Calculated using the example provided on the github
@@ -99,8 +99,8 @@ Protrusion lengths
 Calculated using the example provided on the github
 
 Golgi distribution
-Mean 
-Std 
+Mean 22.65
+Std 15.31
 
 P3: 
 Connection length: 6.24 um
