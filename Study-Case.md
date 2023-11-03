@@ -39,11 +39,13 @@ The morphological analysis was performed in Blender by making use of Cellwalker,
 
 ### 2.3 Intracellular Components Analysis
 
-## 2. Results
-
 <img width="982" alt="image" src="https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/72ae65f3-ad26-488f-803b-51b0ca375afb">
 
 <img width="982" alt="image" src="https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/1b0f3dd4-057c-4cae-9a75-61f1c5b6bdcf">
+
+<img width="618" alt="image" src="https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/c6847324-b7d7-4591-b7a3-118b4cd4b0d5">
+
+## 2. Results
 
 
 
