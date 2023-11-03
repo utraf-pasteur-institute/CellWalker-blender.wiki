@@ -81,66 +81,14 @@ In addition, the paper highlights that during cell division, mitotic cells displ
 The previous study found that interconnection lengths in mitotic cells ranged from 1.3 to 2.25 μm, whereas in migrating cells, they were slightly longer, falling between 1.85 and 2.6 μm, suggesting that ICs can extend over greater distances in migrating cells compared to mitotic ones. Additionally, the diameter of connections in mitotic cells was larger, measuring between 0.85 and 1.082 μm, while in migrating cells, it was slightly smaller, ranging from 0.604 to 0.789 μm. 
 
 
-| Measurement                       | P0     | P3     | P7     |
-|-----------------------------------|--------|--------|--------|
-| Connection Length                 | 6.24 μm| 1.58 μm| 2.32 μm|
-| Connection Diameter (Average)     | 0.62 μm| 0.80 μm| 0.64 μm|
+| Stage | Cell 1 Protrusion Lengths (um) | Cell 2 Protrusion Lengths (um) |
+|-------|---------------------------------|---------------------------------|
+| P0    | 11.71, 9.94                     | 6.38                            |
+| P3    | 12.50                           | 9.51, 9.21                      |
+| P7    | 24.04, 11.88                    | 22.27, 12.71, 25.54             |
 
 
 
-P0: 
-
-
-Cell1
-
-Protrusion lengths
-
-11.71 um
-9.94 um
-
-Cell 2
-
-
-Protrusion lengths
-6.38 um
-
-
-P3: 
-
-
-Cell1
-
-Golgi distribution
-Mean 7.64
-Std 3.77
-
-Protrusion lengths
-12.50 um
-
-Cell 2
-
-Protrusion lengths
-9.51 um 
-9.21 um
-
-
-
-
-P7:
-
-Cell1
-
-
-Protrusion lengths
-24.0401553
-11.8789614
-
-Cell 2
-
-Protrusion lengths
-22.2742206
-12.7061445
-25.5463627
 
 * Interconnection Analysis
 
