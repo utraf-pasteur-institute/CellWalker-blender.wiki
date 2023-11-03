@@ -31,6 +31,7 @@ The morphological analysis was performed in Blender by making use of Cellwalker,
 
 *Cross-sectional analysis of interconenction in P0 using an step = 0.05nm in Cellwalker*
 
+### 2.1 Protrusion Analysis
 
 <img width="982" alt="image" src="https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/dc684694-be02-4c66-bec9-30d41a00df54">
 
