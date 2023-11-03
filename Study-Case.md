@@ -19,7 +19,7 @@ The morphological analysis was performed in Blender by making use of Cellwalker,
 
 
 <p align="center">
-   <img width="982" alt="image" src="https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/314d322f-faa8-46a7-8450-8e2607f1d5d5">
+   <img width="982" alt="image" src="https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/4a825434-a4ae-4875-9915-ee4cb21acb24">
 </p>
 
 *Manual Segmentation of P0 using VAST*
