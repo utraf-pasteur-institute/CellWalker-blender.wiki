@@ -108,14 +108,14 @@ Mean 22.65
 Std 15.31
 
 P3: 
-Connection length: 
-Connection diameter (average of major axis value along cross-sections) 
+Connection length: 1.58
+Connection diameter (average of major axis value along cross-sections) 0.80
 
 Cell1
 
 Golgi distribution
-Mean 
-Std 
+Mean 7.64
+Std 3.77
 
 Protrusion lengths
 Calculated using the example provided on the github
@@ -126,8 +126,8 @@ Protrusion lengths
 Calculated using the example provided on the github
 
 Golgi distribution
-Mean 
-Std 
+Mean 2.40
+Std 1.18
 
 
 P7:
