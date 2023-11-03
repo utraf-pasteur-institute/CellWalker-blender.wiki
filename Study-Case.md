@@ -87,24 +87,29 @@ Connection diameter (average of major axis value along cross-sections) 0.62 um
 Cell1
 
 Golgi distribution
-Mean 26.28
+Mean 26.28 
 Std 14.47
 
 Protrusion lengths
 Calculated using the example provided on the github
 
+Lamellipodia: 11.71 um
+Filopodia: 9.94 um
+
 Cell 2
 
 Protrusion lengths
 Calculated using the example provided on the github
+Lamellipodia: 6.38 um
+Filopodia: No present
 
 Golgi distribution
 Mean 22.65
 Std 15.31
 
 P3: 
-Connection length: 6.24 um
-Connection diameter (average of major axis value along cross-sections) 0.62 um
+Connection length: 
+Connection diameter (average of major axis value along cross-sections) 
 
 Cell1
 
