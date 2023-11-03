@@ -1,6 +1,6 @@
 # Study Case: Assessing Granule Cell Tunneling Connections at Postnatal Days 0, 3, and 7
 
-In this study case, we employed Cellwalker to conduct a morphological analysis of novel tunneling connections that were recently identified in our laboratory, as detailed in the paper titled  ["3D reconstruction of the cerebellar germinal layer reveals tunneling connections between developing granule cells"](https://www.science.org/doi/10.1126/sciadv.adf3471). These connections were analyzed in the External Granular Layer (EGL) of the developing cerebellum in a seven-day-old mouse. While the detailed study is published in the article mentioned above, we have prepared this case study as an example of morphological characterization of granule cells in the EGL of a mouse cerebellum at postnatal days 0, 3 and 7 using CellWalker. The aim of this example is to showcase how CellWalker-blender can provide quantitative insights for real-world data.
+In this study case, we employed Cellwalker to conduct a morphological analysis of novel tunneling connections that were recently identified in our laboratory, as detailed in the paper titled  ["3D reconstruction of the cerebellar germinal layer reveals tunneling connections between developing granule cells"](Cordero et al. https://www.science.org/doi/10.1126/sciadv.adf3471). These connections were analyzed in the External Granular Layer (EGL) of the developing cerebellum in a seven-day-old mouse. While the detailed study is published in the article mentioned above, we have prepared this case study as an example of morphological characterization of granule cells in the EGL of a mouse cerebellum at postnatal days 0, 3 and 7 using CellWalker. The aim of this example is to showcase how CellWalker-blender can provide quantitative insights for real-world data.
 
 ## 1. Segmentation and object reconstruction
 
@@ -78,7 +78,7 @@ During cell division, mitotic cells display a Golgi apparatus that is broken int
 
 ### 3.1. Intercellular Connection Analysis 
 
-Following are some of the results obtained from morphological characterization of the interconnected granule cells from P0, P3 and P7 datasets. While this example study is limited by the number of samples, it shows the potential of the CellWalker to produce biologically relevant insights such as those described by Cordero et al 2023 (https://www.science.org/doi/10.1126/sciadv.adf3471). The quantifications presented below aim to display calculations of biologically important aspects of cells and intracellular organelles. 
+Following are some of the results obtained from morphological characterization of the interconnected granule cells from P0, P3 and P7 datasets. While this example study is limited by the number of samples, it shows the potential of the CellWalker to produce biologically relevant insights such as those described by Cordero et al. 2023 (https://www.science.org/doi/10.1126/sciadv.adf3471). The quantifications presented below aim to display calculations of biologically important aspects of cells and intracellular organelles. 
 
 
 * Interconnection Analysis
