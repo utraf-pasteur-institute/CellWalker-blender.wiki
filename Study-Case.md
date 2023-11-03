@@ -81,6 +81,15 @@ In addition, the paper highlights that during cell division, mitotic cells displ
 The previous study found that interconnection lengths in mitotic cells ranged from 1.3 to 2.25 μm, whereas in migrating cells, they were slightly longer, falling between 1.85 and 2.6 μm, suggesting that ICs can extend over greater distances in migrating cells compared to mitotic ones. Additionally, the diameter of connections in mitotic cells was larger, measuring between 0.85 and 1.082 μm, while in migrating cells, it was slightly smaller, ranging from 0.604 to 0.789 μm. 
 
 P0: 
+Object name	Surface area	Volume
+Segment__0001_Cell2	471.4051618	58.34924964
+Segment__0002_Nuclei_2	172.6175185	94.36790273
+Segment__0006_Nuclei_1	194.1598799	100.3960812
+Segment__0008_Golgi_2	14.15677955	0.365048327
+Segment__0009_Golgi_1	9.450310286	0.295531511
+Segment__0004_Cell1.002	670.1624914	84.36082585
+
+
 Connection length: 6.24 um
 Connection diameter (average of major axis value along cross-sections) 0.62 um
 
@@ -98,6 +107,7 @@ Filopodia: 9.94 um
 
 Cell 2
 
+
 Protrusion lengths
 Calculated using the example provided on the github
 Lamellipodia: 6.38 um
@@ -111,6 +121,18 @@ P3:
 Connection length: 1.58
 Connection diameter (average of major axis value along cross-sections) 0.80
 
+Object name	Surface area	Volume
+Segment__0001_Cell1_	662.3689436	89.55619348
+Segment__0002_Cell1_.Nuclei_1	196.7472317	97.85052382
+Segment__0003_Cell1_.Cell_2	713.0844669	86.71656801
+Segment__0004_Cell1_.Cell_2.Nuclei_2	204.9371815	103.8817557
+Segment__0005_Cell1_.TNT	6.273187868	0.477652521
+Segment__0006_Cell1_.Golgi_C1	11.20271208	0.408482947
+Segment__0007_Cell1_.Centrosome_C1	0.479960734	0.013731866
+Segment__0008_Cell1_.Cell_2.Centrosome_C1	0.52751811	0.018275829
+Segment__0009_Cell1_.Cell_2.Golgi_C1	10.82719436	0.638022042
+
+
 Cell1
 
 Golgi distribution
@@ -119,10 +141,14 @@ Std 3.77
 
 Protrusion lengths
 Calculated using the example provided on the github
+12.50 um
 
 Cell 2
 
 Protrusion lengths
+9.51 um 
+9.21 um
+
 Calculated using the example provided on the github
 
 Golgi distribution
