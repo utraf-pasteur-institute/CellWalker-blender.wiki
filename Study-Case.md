@@ -41,13 +41,13 @@ In the previous[study](https://www.science.org/doi/10.1126/sciadv.adf3471), we n
    <img width="982" alt="crossection-protrustions" src="https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/dc684694-be02-4c66-bec9-30d41a00df54">
 </p>
 
-*Cross-sectional analysis of protrusions in P0 using an step = 0.05 nm in Cellwalker*
+*Cross-sectional analysis of protrusions in P0 using an step = 0.05 nm in CellWalker*
 
 <p align="center">
    <img width="982" alt="image" src="https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/029b93ed-5d37-42ab-bf45-447ae36a41ff">
 </p>
 
-*Distance analysis of protrusions in P0 using Cellwalker*
+*Distance analysis of protrusions in P0 using CellWalker*
 
 ### 2.3 Intracellular Components Analysis
 
@@ -57,21 +57,21 @@ During cell division, mitotic cells display a Golgi apparatus that is broken int
    <img width="982" alt="image" src="https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/72ae65f3-ad26-488f-803b-51b0ca375afb">
 </p>
 
-*Surface and Volume of intracellular conmponents in P0 using Cellwalker*
+*Surface and Volume of intracellular conmponents in P0 using CellWalker*
 
 
 <p align="center">
    <img width="982" alt="image" src="https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/1b0f3dd4-057c-4cae-9a75-61f1c5b6bdcf">
 </p>
 
-*Angular distribution of Golgi around the nucleus in P0 using Cellwalker*
+*Angular distribution of Golgi around the nucleus in P0 using CellWalker*
 
 
 <p align="center">
   <img width="618" alt="image" src="https://github.com/utraf-pasteur-institute/CellWalker-blender/assets/40121093/c6847324-b7d7-4591-b7a3-118b4cd4b0d5">
 </p>
 
-*Intracellular component distribution between Cellwalker and using a serial image viewer*
+*Intracellular component distribution between CellWalker and using a serial image viewer*
 
 
 ## 3. Results
@@ -91,6 +91,7 @@ Following are some of the results obtained from morphological characterization o
 
 ### 3.2. Protrusion Analysis 
 
+* Protrusion Analysis
 
 | Stage | Cell 1 Protrusion Lengths (um) | Cell 2 Protrusion Lengths (um) |
 |-------|---------------------------------|---------------------------------|
@@ -99,7 +100,7 @@ Following are some of the results obtained from morphological characterization o
 | P7    | 24.04, 11.88                    | 22.27, 12.71, 25.54             |
 
 
-### 3.2. Intracellular Components Analysis 
+### 3.3. Intracellular Components Analysis 
 
 
 * Golgi Distribution
